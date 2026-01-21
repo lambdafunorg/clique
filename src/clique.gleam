@@ -7,6 +7,7 @@ import clique/handle.{type Handle}
 import clique/internal/node_group
 import clique/internal/viewport
 import clique/node
+import clique/path
 import clique/transform.{type Transform}
 import gleam/result
 import lustre
@@ -14,6 +15,21 @@ import lustre/attribute.{type Attribute}
 import lustre/component
 import lustre/element.{type Element}
 import lustre/element/keyed
+
+// RE-EXPORTS ------------------------------------------------------------------
+
+/// Re-export the path module for edge path interpolation
+pub const path_linear = path.linear
+
+pub const path_bezier = path.bezier
+
+pub const path_step = path.step
+
+pub const path_point_at = path.point_at
+
+pub const path_midpoint = path.midpoint
+
+pub const path_length = path.length
 
 // COMPONENTS ------------------------------------------------------------------
 
